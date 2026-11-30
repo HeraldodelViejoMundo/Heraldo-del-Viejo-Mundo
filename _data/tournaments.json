@@ -1,21 +1,21 @@
 [
   {
-    "fecha": "2026-11-29",
+    "fecha": "2026-12-06",
     "fecha_fin": null,
-    "nombre": "Torneo Warhammer Fantasy Battles Senescales de Gondor - Noviembre 2026",
-    "ciudad": "Leganés (Madrid)",
-    "direccion": null,
-    "sistema": "WHFB Octava",
-    "puntos": 3000,
-    "plazas": null,
+    "nombre": "III Jornada Old World Valencia",
+    "ciudad": "València",
+    "direccion": "Monte Ronin, Calle Daoiz y Velarde, Valencia 46021, España",
+    "sistema": "The Old World",
+    "puntos": null,
+    "plazas": 12,
     "precio": null,
-    "url_inscripcion": "https://torneoswarhammer.com/torneos/torneo-warhammer-fantasy-battles-senescales-de-gondor-noviembre-2026/",
+    "url_inscripcion": "https://www.bestcoastpairings.com/event/eYzImKbxCHwx",
     "url_bases": null,
-    "organizador": null,
+    "organizador": "daoiz y velarde 6",
     "notas": null,
-    "fuente": "torneos_warhammer",
+    "fuente": "bcp",
     "destacado": false,
-    "es_madrid": true
+    "es_madrid": false
   },
   {
     "fecha": "2026-12-06",
