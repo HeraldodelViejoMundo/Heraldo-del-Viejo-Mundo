@@ -1,23 +1,5 @@
 [
   {
-    "fecha": "2026-12-05",
-    "fecha_fin": null,
-    "nombre": "METROPOLIS - PATRULLAS TOW",
-    "ciudad": "Madrid",
-    "direccion": null,
-    "sistema": "The Old World",
-    "puntos": null,
-    "plazas": null,
-    "precio": null,
-    "url_inscripcion": "https://www.bestcoastpairings.com/event/REYyFbNVtnn9",
-    "url_bases": null,
-    "organizador": "Metropolis Center",
-    "notas": null,
-    "fuente": "bcp",
-    "destacado": false,
-    "es_madrid": true
-  },
-  {
     "fecha": "2026-12-06",
     "fecha_fin": null,
     "nombre": "METROPOLIS CENTER - TOW DICIEMBRE",
@@ -68,6 +50,24 @@
     "organizador": null,
     "notas": null,
     "fuente": "torneos_warhammer",
+    "destacado": false,
+    "es_madrid": false
+  },
+  {
+    "fecha": "2026-12-12",
+    "fecha_fin": null,
+    "nombre": "LA CAZA DE LOS VAMPIROS",
+    "ciudad": "Bilbao",
+    "direccion": "Iruña Kalea, Bilbao 48014, España",
+    "sistema": "The Old World",
+    "puntos": null,
+    "plazas": 30,
+    "precio": null,
+    "url_inscripcion": "https://www.bestcoastpairings.com/event/m1gPUE43ZLPx",
+    "url_bases": null,
+    "organizador": "Bilbohammer",
+    "notas": null,
+    "fuente": "bcp",
     "destacado": false,
     "es_madrid": false
   },
