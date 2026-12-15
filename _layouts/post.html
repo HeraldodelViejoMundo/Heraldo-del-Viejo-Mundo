@@ -110,8 +110,8 @@ layout: default
     </div>
   {% endif %}
 
-{% if page.comments != false %}
-  {% include disqus.html %}
-{% endif %}
+{% comment %} Comentarios de Disqus desactivados el 15-12-2026: el plan gratuito mete anuncios. Para reactivarlos, descomentar:
+{% if page.comments != false %}{% include disqus.html %}{% endif %}
+{% endcomment %}
 
 </div>
