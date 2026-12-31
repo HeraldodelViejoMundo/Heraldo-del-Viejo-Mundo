@@ -56,6 +56,24 @@
   {
     "fecha": "2027-01-09",
     "fecha_fin": null,
+    "nombre": "Torneo TOW Saruman ENERO",
+    "ciudad": "Albacete",
+    "direccion": "Calle Antonio Machado, 7, Albacete 02003, España",
+    "sistema": "The Old World",
+    "puntos": null,
+    "plazas": 20,
+    "precio": null,
+    "url_inscripcion": "https://www.bestcoastpairings.com/event/yPvs6rA3k60H",
+    "url_bases": null,
+    "organizador": "saruman games",
+    "notas": null,
+    "fuente": "bcp",
+    "destacado": false,
+    "es_madrid": false
+  },
+  {
+    "fecha": "2027-01-09",
+    "fecha_fin": null,
     "nombre": "Torneo The Old World por equipos Copa Mare Nostrum Barcelona - Enero 2027",
     "ciudad": "Pineda de Mar (Barcelona)",
     "direccion": null,
@@ -106,24 +124,6 @@
     "fuente": "newrecruit",
     "destacado": false,
     "es_madrid": false
-  },
-  {
-    "fecha": "2027-01-17",
-    "fecha_fin": null,
-    "nombre": "Torneo TOW por equipos - 17 de enero de 2027",
-    "ciudad": "Leganés (Madrid)",
-    "direccion": "El Arca Negra · C/ Rey Pastor 48, 28914 Leganés",
-    "sistema": "The Old World",
-    "puntos": null,
-    "plazas": null,
-    "precio": "50 €",
-    "url_inscripcion": "https://elarcanegra.com/products/torneo-tow-por-equipos-17-de-enero-de-2027",
-    "url_bases": null,
-    "organizador": "El Arca Negra",
-    "notas": null,
-    "fuente": "arca_negra",
-    "destacado": true,
-    "es_madrid": true
   },
   {
     "fecha": "2027-01-17",
@@ -196,5 +196,23 @@
     "fuente": "torneos_warhammer",
     "destacado": false,
     "es_madrid": false
+  },
+  {
+    "fecha": "2027-01-31",
+    "fecha_fin": null,
+    "nombre": "Torneo TOW, 31 de enero de 2027",
+    "ciudad": "Leganés (Madrid)",
+    "direccion": "El Arca Negra · C/ Rey Pastor 48, 28914 Leganés",
+    "sistema": "The Old World",
+    "puntos": null,
+    "plazas": null,
+    "precio": "15 €",
+    "url_inscripcion": "https://elarcanegra.com/products/torneo-tow-31-de-enero-de-2027",
+    "url_bases": null,
+    "organizador": "El Arca Negra",
+    "notas": null,
+    "fuente": "arca_negra",
+    "destacado": true,
+    "es_madrid": true
   }
 ]
